@@ -12,12 +12,7 @@
 		"jsx": "react-jsx",
 		"jsxImportSource": "react",
 		"noEmit": true,
-		"types": ["node"],
-		"baseUrl": ".",
-		"paths": {
-			"react": ["node_modules/@types/react"],
-			"react-dom": ["node_modules/@types/react-dom"]
-		}
+		"types": ["node", "vite/client"]
 	},
 	"include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.d.ts"]
 }
